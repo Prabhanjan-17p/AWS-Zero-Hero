@@ -63,11 +63,37 @@ Example:
 
 A bank stores customer account information on its private cloud because sensitive financial data requires higher security.
 
-Public Cloud vs Private Cloud
-Feature	Public Cloud	Private Cloud
-Ownership	Cloud Provider	Single Organization
-Cost	Lower	Higher
-Security	Good	Very High
-Maintenance	Provider	Organization
-Scalability	High	Limited
-Example	AWS, Azure, Google Cloud	Bank's Internal Cloud~~
+PUBLIC CLOUD VS PRIVATE CLOUD
+
+1. Ownership
+
+   * Public Cloud: Owned and managed by a cloud provider.
+   * Private Cloud: Owned and managed by a single organization.
+
+2. Cost
+
+   * Public Cloud: Lower cost due to shared infrastructure.
+   * Private Cloud: Higher cost because the organization maintains dedicated resources.
+
+3. Security
+
+   * Public Cloud: Good security provided by the cloud vendor.
+   * Private Cloud: Very high security with greater control over data and infrastructure.
+
+4. Maintenance
+
+   * Public Cloud: Managed by the cloud provider.
+   * Private Cloud: Managed by the organization itself.
+
+5. Scalability
+
+   * Public Cloud: Highly scalable and can quickly increase or decrease resources.
+   * Private Cloud: Scalability is limited by the organization's infrastructure.
+
+Examples:
+
+* Public Cloud: AWS, Microsoft Azure, Google Cloud Platform (GCP)
+* Private Cloud: A bank's internal cloud infrastructure or an organization's private data center.
+
+Conclusion:
+Public Cloud is cost-effective, flexible, and suitable for most businesses. Private Cloud offers greater security and control, making it ideal for organizations handling sensitive data.
