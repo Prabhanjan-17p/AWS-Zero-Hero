@@ -1,0 +1,73 @@
+1. What is Cloud Computing?
+
+Cloud Computing is the delivery of computing services such as servers, storage, databases, networking, software, and analytics over the internet instead of using your own physical computer or data center.
+
+Example:
+
+Instead of storing files on your laptop, you store them on Google Drive and access them from anywhere using the internet.
+
+Real-life analogy:
+Cloud is like renting a house instead of buying one. You use the resources when needed and pay only for what you use.
+
+2. What is AWS?
+
+AWS (Amazon Web Services) is a cloud computing platform provided by Amazon Web Services.
+
+It provides more than 200 cloud services including:
+
+Virtual Servers (EC2)
+Storage (S3)
+Databases (RDS)
+Networking (VPC)
+Security (IAM)
+Serverless Computing (Lambda)
+Example:
+
+If you build a Java Spring Boot application, instead of buying a physical server, you can deploy it on Amazon EC2 and make it available worldwide.
+
+3. What is a Public Cloud?
+
+A Public Cloud is a cloud environment owned and managed by a third-party cloud provider, where resources are shared among multiple customers.
+
+Examples:
+Amazon Web Services
+Microsoft Azure
+Google Cloud
+Advantages:
+
+✅ Low cost
+✅ No maintenance required
+✅ Easily scalable
+✅ Pay-as-you-go pricing
+
+Example:
+
+A startup hosts its website on AWS. The servers are shared with other AWS customers, but data remains isolated.
+
+4. What is a Private Cloud?
+
+A Private Cloud is a cloud environment dedicated to a single organization. The infrastructure is not shared with other companies.
+
+Examples:
+A bank running its own cloud infrastructure.
+A government organization maintaining its own data center.
+Large enterprises using OpenStack or VMware vSphere.
+Advantages:
+
+✅ More security
+✅ Better control
+✅ Compliance with regulations
+✅ Custom configurations
+
+Example:
+
+A bank stores customer account information on its private cloud because sensitive financial data requires higher security.
+
+Public Cloud vs Private Cloud
+Feature	Public Cloud	Private Cloud
+Ownership	Cloud Provider	Single Organization
+Cost	Lower	Higher
+Security	Good	Very High
+Maintenance	Provider	Organization
+Scalability	High	Limited
+Example	AWS, Azure, Google Cloud	Bank's Internal Cloud~~
